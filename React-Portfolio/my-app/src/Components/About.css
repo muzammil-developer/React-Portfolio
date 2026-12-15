@@ -1,0 +1,35 @@
+.about {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 100px;
+  background-color: #1e1b4b;
+  color: #ffffff;
+}
+
+.about-content {
+  max-width: 800px;
+  text-align: left;
+}
+
+.about-content h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #c084fc;
+  margin-bottom: 25px;
+}
+
+.about-content h2 {
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #c4b5fd;
+  max-width: 750px;
+}
